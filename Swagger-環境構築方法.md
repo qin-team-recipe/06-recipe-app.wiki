@@ -2,15 +2,7 @@
 
 ### 前提
 
-#### 前提 ①DockerDesktop をインストールする
-
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)をインストールする。
-
-#### 前提 ②npm パッケージをインストールする
-
-- `specs/` にて npm パッケージをインストールする。
-  - `cd specs`
-  - `npm ci`
 
 ### ①Swagger の統合 watch 処理を起動する
 
