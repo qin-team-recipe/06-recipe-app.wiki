@@ -22,17 +22,20 @@ FIXME：会議終了後に埋める
   - 担当者：END
     - かきお
   - 担当者：かきお
-    - かきお
+    - END
 - バックエンド
   - 担当者：END
     - かきお
   - 担当者： {FIXME}
+    - {FIXME}
 
 ### タスクの割り振り素案
 
-[【チーム06】レシピアプリ管理台帳](https://docs.google.com/spreadsheets/d/1ZvfixYTq-6rU7vICbrXRhv4G_c8UXRXI5xzdiFWdBPI/edit#gid=0)
+[【チーム06】レシピアプリ管理台帳](https://docs.google.com/spreadsheets/d/1ZvfixYTq-6rU7vICbrXRhv4G_c8UXRXI5xzdiFWdBPI/edit#gid=0)<br>
 👆すみません。。直近時間がなかったため、一旦簡単にスプシに書いております。こちら、おいおいIssueやProjectに落とし込んでいきます。
 
 ### その他
 - データベースの種類は何使う？（MySQL / PostgreSQL）
+  - ローカル環境の ID/PW は合わせたいですね。
+  - かきおの方でDockerfileを用意しようかなと考え中。。🤔
 
