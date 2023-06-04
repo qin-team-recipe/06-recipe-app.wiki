@@ -15,7 +15,8 @@ Swagger は `specs/`直下の `swagger.yaml` を見て、SwaggerUI を表示し�
 - 新規ターミナルを開く
 - `specs/`にて、`gulpfile.js`を起動する
   - `cd specs`
-  - `npm start`
+  - `npm ci`
+  - `npm run start`
 
 ## STEP②SwaggerUI をコンテナを利用して起動する
 
