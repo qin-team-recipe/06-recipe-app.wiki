@@ -1,0 +1,38 @@
+# 開発キックオフMTG_20130605
+
+## ✅ 決定事項
+
+FIXME：会議終了後に埋める
+
+## 📝 内容
+### 開発キックオフMTGのゴール
+各自が自分のTODOがわかり、作業着手できる状態となること
+
+### コミットルール
+
+[ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
+
+### ディレクトリ構成
+
+[かきお考案](https://github.com/qin-team-recipe/06-recipe-app)
+
+### コードレビュー担当者
+
+- フロントエンド
+  - 担当者：END
+    - かきお
+  - 担当者：かきお
+    - かきお
+- バックエンド
+  - 担当者：END
+    - かきお
+  - 担当者： {FIXME}
+
+### タスクの割り振り素案
+
+[【チーム06】レシピアプリ管理台帳](https://docs.google.com/spreadsheets/d/1ZvfixYTq-6rU7vICbrXRhv4G_c8UXRXI5xzdiFWdBPI/edit#gid=0)
+👆すみません。。直近時間がなかったため、一旦簡単にスプシに書いております。こちら、おいおいIssueやProjectに落とし込んでいきます。
+
+### その他
+- データベースの種類は何使う？（MySQL / PostgreSQL）
+
