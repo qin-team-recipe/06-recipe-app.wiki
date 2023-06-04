@@ -10,11 +10,12 @@ FIXME：会議終了後に埋める
 
 ### コミットルール
 
-[ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
+- [ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
 
 ### ディレクトリ構成
 
-[かきお考案](https://github.com/qin-team-recipe/06-recipe-app)
+- [かきお考案](https://github.com/qin-team-recipe/06-recipe-app)
+- [ENDさん考案](https://github.com/XNCOAISN/qin-team-recipe-structure-example)
 
 ### コードレビュー担当者
 
