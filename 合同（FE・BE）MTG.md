@@ -19,7 +19,10 @@
   - パッケージ
     - trc
     - react-query
+  - ER図
     - prisma-erd-generator
+  - test
+    - https://nextjs.org/docs/pages/building-your-application/optimizing/testing#setting-up-jest-with-the-rust-compiler 
 
 
 #### 不要な設定はないか
