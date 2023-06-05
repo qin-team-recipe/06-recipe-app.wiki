@@ -8,20 +8,14 @@
 ### 開発キックオフMTGのゴール
 各自が自分のTODOがわかり、作業着手できる状態となること
 
-### コミットルール / PRルール
-
-- [ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
-
 ### ディレクトリ構成・使用パッケージ
 
 - [かきお考案](https://github.com/qin-team-recipe/06-recipe-app)
 - [ENDさん考案](https://github.com/XNCOAISN/qin-team-recipe-structure-example)
 
+### コミットルール / PRルール
 
-#### 不要な設定はないか
-- prettier
-- eslint
-- vscode.extensions
+- [ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
 
 
 ### 🚧コードレビュー担当者
