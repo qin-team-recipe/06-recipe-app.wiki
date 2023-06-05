@@ -12,10 +12,12 @@ FIXME：会議終了後に埋める
 
 - [ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
 
-### ディレクトリ構成
+### ディレクトリ構成・使用パッケージ
 
 - [かきお考案](https://github.com/qin-team-recipe/06-recipe-app)
 - [ENDさん考案](https://github.com/XNCOAISN/qin-team-recipe-structure-example)
+  - trc
+  - prisma-erd-generator
 
 ### コードレビュー担当者
 
