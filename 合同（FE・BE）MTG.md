@@ -2,7 +2,7 @@
 
 ## ✅ 決定事項
 
-FIXME：会議終了後に埋める
+🚧FIXME：会議終了後に埋める
 
 ## 📝 内容
 ### 開発キックオフMTGのゴール
@@ -27,7 +27,7 @@ FIXME：会議終了後に埋める
 - vscode.extensions
 
 
-### コードレビュー担当者
+### 🚧コードレビュー担当者
 
 - フロントエンド
   - 担当者：END
@@ -45,7 +45,7 @@ FIXME：会議終了後に埋める
 [【チーム06】レシピアプリ管理台帳](https://docs.google.com/spreadsheets/d/1ZvfixYTq-6rU7vICbrXRhv4G_c8UXRXI5xzdiFWdBPI/edit#gid=0)<br>
 👆すみません。。直近時間がなかったため、一旦簡単にスプシに書いております。こちら、おいおいIssueやProjectに落とし込んでいきます。
 
-### その他
+### 🚧その他
 - データベースの種類は何使う？（MySQL / PostgreSQL）
   - ローカル環境の ID/PW は合わせたいですね。
   - かきおの方でDockerfileを用意しようかなと考え中。。🤔
