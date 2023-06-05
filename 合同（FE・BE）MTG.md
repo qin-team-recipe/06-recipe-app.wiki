@@ -18,6 +18,7 @@
 - [ENDさん考案](https://github.com/XNCOAISN/qin-team-recipe-structure-example)
   - パッケージ
     - trc
+    - react-query
     - prisma-erd-generator
 
 
