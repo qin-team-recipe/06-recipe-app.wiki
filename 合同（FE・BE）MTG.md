@@ -8,6 +8,12 @@
 ### 開発キックオフMTGのゴール
 各自が自分のTODOがわかり、作業着手できる状態となること
 
+### バックエンドの件
+- みんなバックエンド希望！→がっつり別アプリでもよいのでは？
+  - Express?
+  - NestJS?
+  - あと何かある？
+
 ### ディレクトリ構成・使用パッケージ
 
 - [かきお考案](https://github.com/qin-team-recipe/06-recipe-app)
@@ -35,6 +41,7 @@
 - [Slackにて投票実施](https://qinsalon.slack.com/archives/C059JSRPRA5/p1685924129863709)
 - [【チーム06】レシピアプリ管理台帳](https://docs.google.com/spreadsheets/d/1ZvfixYTq-6rU7vICbrXRhv4G_c8UXRXI5xzdiFWdBPI/edit#gid=0)<br>
 👆すみません。。直近時間がなかったため、一旦簡単にスプシに書いております。こちら、おいおいIssueやProjectに落とし込んでいきます。
+- 🚧最初の1画面くらいはここで決めたいです！
 
 ### その他
 - 🚧データベースの種類は何使う？（MySQL / PostgreSQL）
@@ -50,3 +57,7 @@
 - Githubチームリポジトリに招待するため、Githubアカウントを教えてください。
 - バックエンド開発する方には　PlanetScaleのメンバー権限を付与しますので、メールアドレスを教えてください。
 - バックエンド側のタスク割り振り等は現在奮闘中ですので、少々お待ちください…🙏
+- 今後のざっと流れ（既出話）
+  - ENDさんがフロント・バック・DB接続
+  - ki-taさん・かきおがAPIスキーマ定義
+  - どんどんフロント開発
