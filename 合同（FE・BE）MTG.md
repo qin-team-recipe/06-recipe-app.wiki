@@ -44,6 +44,7 @@
 - [【チーム06】レシピアプリ管理台帳](https://docs.google.com/spreadsheets/d/1ZvfixYTq-6rU7vICbrXRhv4G_c8UXRXI5xzdiFWdBPI/edit#gid=0)<br>
 👆すみません。。直近時間がなかったため、一旦簡単にスプシに書いております。こちら、おいおいIssueやProjectに落とし込んでいきます。
 - 🚧最初の1画面くらいはここで決めたいです！
+- エラーハンドリング（フロント）、ki-taさんにおまかせ説
 
 ### その他
 - 🚧データベースの種類は何使う？（MySQL / PostgreSQL）
