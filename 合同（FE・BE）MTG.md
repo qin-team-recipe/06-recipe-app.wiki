@@ -50,3 +50,7 @@ FIXME：会議終了後に埋める
   - ローカル環境の ID/PW は合わせたいですね。
   - かきおの方でDockerfileを用意しようかなと考え中。。🤔
 - URLはひとまずこんな感じ？→[URL一覧](https://github.com/qin-team-recipe/06-recipe-app/wiki/URL%E4%B8%80%E8%A6%A7)
+
+### アナウンス
+- Githubチームリポジトリに招待するため、Githubアカウントを教えてください。
+- バックエンド開発する方には　PlanetScaleのメンバー権限を付与しますので、メールアドレスを教えてください。
