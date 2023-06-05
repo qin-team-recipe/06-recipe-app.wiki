@@ -49,6 +49,8 @@
 - 🚧URLはひとまずこんな感じ？→[URL一覧](https://github.com/qin-team-recipe/06-recipe-app/wiki/URL%E4%B8%80%E8%A6%A7)
 - Storybook ってどうなんですかね。。？🤔
   - 個人的には使ってみたい（利益考えずの好奇心）
+- Wiki のトップがHOMEでダサいのですが、いい感じにできないですかね…？🤔
+  - 「こうすると Wiki はみやすいよ！」とかあれば、超教えて欲しい
 
 ### アナウンス
 - Githubチームリポジトリに招待するため、Githubアカウントを教えてください。
