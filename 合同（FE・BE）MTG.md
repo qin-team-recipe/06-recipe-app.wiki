@@ -16,8 +16,16 @@ FIXME：会議終了後に埋める
 
 - [かきお考案](https://github.com/qin-team-recipe/06-recipe-app)
 - [ENDさん考案](https://github.com/XNCOAISN/qin-team-recipe-structure-example)
-  - trc
-  - prisma-erd-generator
+  - パッケージ
+    - trc
+    - prisma-erd-generator
+
+
+#### 不要な設定はないか
+- prettier
+- eslint
+- vscode.extensions
+
 
 ### コードレビュー担当者
 
