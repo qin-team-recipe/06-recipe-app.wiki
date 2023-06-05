@@ -8,7 +8,7 @@
 ### 開発キックオフMTGのゴール
 各自が自分のTODOがわかり、作業着手できる状態となること
 
-### コミットルール
+### コミットルール / PRルール
 
 - [ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
 
