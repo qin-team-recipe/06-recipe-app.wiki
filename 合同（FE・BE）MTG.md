@@ -45,11 +45,11 @@
 [【チーム06】レシピアプリ管理台帳](https://docs.google.com/spreadsheets/d/1ZvfixYTq-6rU7vICbrXRhv4G_c8UXRXI5xzdiFWdBPI/edit#gid=0)<br>
 👆すみません。。直近時間がなかったため、一旦簡単にスプシに書いております。こちら、おいおいIssueやProjectに落とし込んでいきます。
 
-### 🚧その他
-- データベースの種類は何使う？（MySQL / PostgreSQL）
+### その他
+- 🚧データベースの種類は何使う？（MySQL / PostgreSQL）
   - ローカル環境の ID/PW は合わせたいですね。
   - かきおの方でDockerfileを用意しようかなと考え中。。🤔
-- URLはひとまずこんな感じ？→[URL一覧](https://github.com/qin-team-recipe/06-recipe-app/wiki/URL%E4%B8%80%E8%A6%A7)
+- 🚧URLはひとまずこんな感じ？→[URL一覧](https://github.com/qin-team-recipe/06-recipe-app/wiki/URL%E4%B8%80%E8%A6%A7)
 
 ### アナウンス
 - Githubチームリポジトリに招待するため、Githubアカウントを教えてください。
