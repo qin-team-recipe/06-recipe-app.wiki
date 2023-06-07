@@ -7,6 +7,9 @@
 
 - [ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
 
+### タスク
+- こすさんフロント
+
 ### その他
 - Storybookの使用是非
 - Runtimeは Edge? / Node?
