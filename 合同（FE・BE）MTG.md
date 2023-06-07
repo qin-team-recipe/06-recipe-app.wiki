@@ -1,3 +1,19 @@
+# 開発キックオフMTG_20130607
+## 📝 内容
+### コミットルール・プルリクエストルール（ki-taさん）
+
+- [ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
+
+### その他
+- Storybookの使用是非
+- Runtimeは Edge? / Node?
+- Wikiページをカッコよくする方法知っている人がいたら募集
+- prettier / ESLint の設定をみんなから募集し、設定を決める
+
+### 相談
+- ディレクトリ構成の修正について、PR出すのが6/9(金)の朝が期待値となるが大丈夫？
+
+
 # 開発キックオフMTG_20130605
 
 ## ✅ 決定事項
@@ -7,7 +23,7 @@
 - ディレクトリ構成はENDさんの指摘をかきおが取り込む
   - 一度しか使わないコンポーネントは`app/`配下
   - コンポーネントディレクトリ・ファイルはパスカルケース
--　　コードレビューは特定の担当者をつけず、手が空いている人がやる
+- コードレビューは特定の担当者をつけず、手が空いている人がやる
 - テスト→[Next.jsドキュメント](https://nextjs.org/docs/pages/building-your-application/optimizing/testing#setting-up-jest-with-the-rust-compiler)
 - 0605キックオフに参加した人は一画面目確定
   - mumei：トップ画面（検索なし）
