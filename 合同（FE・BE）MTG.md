@@ -1,5 +1,8 @@
 # 開発キックオフMTG_20130607
 ## 📝 内容
+### 開発キックオフMTGのゴール
+各自が自分のTODOがわかり、作業着手できる状態となること
+
 ### コミットルール・プルリクエストルール（ki-taさん）
 
 - [ki-taさん考案](https://qinsalon.slack.com/files/T01FHU7HLER/F059ZUXE6MR?origin_team=T01FHU7HLER)
