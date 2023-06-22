@@ -4,7 +4,7 @@
 | トップ画面（検索）       | /?q=foo                          |          |
 | シェフ詳細画面           | /chefs/{chefId}                  |          |
 | レシピ詳細画面           | /recipes/{recipeId}              |          |
-| お気に入り画面           | /favorites                       |          |
+| お気に入り画面           | /favos                       |          |
 | マイレシピ作成画面       | /recipes/new                     |          |
 | 材料追加画面             | /ingredients/new                 |          |
 | 材料編集画面             | /ingredients/{ingredientId}/edit |          |
