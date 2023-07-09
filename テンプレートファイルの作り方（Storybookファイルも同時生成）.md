@@ -7,4 +7,4 @@
   - What is your component name?
     - コンポーネント名を入力する。ex. RecipeDetail
 
-<img width="844" alt="image" src="https://github.com/qin-team-recipe/06-recipe-app/assets/65984887/4563225c-ea4c-4a5d-b33c-3fb8d4157b66">
+<img width="792" alt="component-gen" src="https://github.com/qin-team-recipe/06-recipe-app/assets/65984887/bf9bd429-2968-49d9-a3c5-73eb09f09f1c">
