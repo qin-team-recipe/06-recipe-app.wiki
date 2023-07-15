@@ -31,3 +31,8 @@ GitHub が提供するプロジェクト運用のためのツール
 参考 : https://docs.github.com/ja/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue
 
 
+私自身、実案件で運用しているわけではないので、運用方法に間違いがあると思いますので、何かありましたらSlack等でご連絡下さい。
+
+その他、Github Project の使い方については以下を参考にして下さい🙏 
+
+https://docs.github.com/ja/issues/planning-and-tracking-with-projects
